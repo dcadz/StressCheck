@@ -1,0 +1,10 @@
+{
+  "description": "Helps university students in the Philippines explore estimated stress levels from lifestyle and academic inputs, with confidence insights and wellbeing reminders for educational use.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

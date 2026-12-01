@@ -1,0 +1,8 @@
+StressCheck Member 4 handoff contents
+
+README-FOR-MEMBER-5.md     Handoff instructions and integration checklist
+API-CONTRACT.md             Exact frontend/backend contract
+frontend/                   Complete React/Vite frontend source
+frontend/docs/              Live demo walkthrough
+model-and-data/             Final joblib model, notebook, and source CSV
+project-documents/          Instructor requirements and grading rubric
