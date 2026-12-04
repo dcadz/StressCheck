@@ -20,10 +20,6 @@ const importance = [
   ["Resting heart rate", 0.083],
   ["Social support", 0.079],
   ["Weekly exercise", 0.061],
-  ["Current GWA", 0.052],
-  ["Daily screen time", 0.048],
-  ["Units enrolled", 0.032],
-  ["Caffeine intake", 0.017],
   ["Age", 0.009],
   ["Sex", 0.004],
 ] as const;
